@@ -14,6 +14,9 @@ const EXAMPLES = [
   "hello world",
   "нешто на кирилица",
   "something with emojis 🤙🏾 ",
+  // Cover the boundary where the high surrogate needs more than 16 bits.
+  "\u{1FFFF}\u{20000}\u{20001}\u{10FFFF}",
+  "𠮷田 / 𩸽 / 🤙🏾",
   "Supabaseは、オープンソースの Firebase 代替製品です。エンタープライズグレードのオープンソースツールを使って、Firebase の機能を構築しています。",
 ];
 
